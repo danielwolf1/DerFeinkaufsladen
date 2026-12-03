@@ -1,2 +1,7 @@
 @import 'product-detail';
 @import 'line-item';
+@import 'checkout-register';
+
+.neonCheckoutOffers_badge {
+  display: inline-flex;
+}

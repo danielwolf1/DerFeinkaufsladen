@@ -1,0 +1,18 @@
+// Checkout register page: Amazon Pay box left, login card right, register card full width below.
+// The theme orders the cards via flex `order` (login 1, Amazon 2) from md upwards.
+@include media-breakpoint-up(md) {
+    .is-ctl-register.is-act-checkoutregisterpage .checkout-main {
+        .swag-amazon-pay-card {
+            order: 1;
+            width: calc(50% - 10px);
+            max-width: calc(50% - 10px);
+            margin: 10px 20px 10px 0;
+        }
+
+        .login-card {
+            order: 2;
+            width: calc(50% - 10px);
+            margin: 10px 0;
+        }
+    }
+}
